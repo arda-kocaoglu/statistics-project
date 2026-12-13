@@ -1,0 +1,33 @@
+# Yerel araçlar ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Yerel yapılandırma ve kimlik bilgileri
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Derleme çıktıları
+/build/
+/out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Yerel veri ve tahmin çıktıları
+/veriseti.csv
+/egitim_tahmin.txt
+/test_tahmin.txt
+/istatistik
